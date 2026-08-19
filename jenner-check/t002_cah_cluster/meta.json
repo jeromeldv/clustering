@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_cah_cluster",
+  "source_file": "cours-20241002T144907Z-001/cours/pgm_P3_profilweb.txt",
+  "source_blob_sha": "f5f671a107cd489fc68dbc6801d59077b392f384",
+  "source_commit": "cff7d0e48e9aadcfb4a721626099d7e807222994",
+  "notes": "Etape 5.1 (hierarchical clustering, Ward's method): PROC CLUSTER METHOD=WARD OUTTREE=, sorted by cluster count. Input is a small fabricated set of num_cli + six ACM-dimension coordinates standing in for the real PROC CORRESP output (not obtainable from a 20-row mock sample). The author's later _SPRSQ_/_CCC_ elbow-point extraction was summarized as a direct PROC PRINT of the cluster history table instead (Jenner's OUTTREE= currently omits _SPRSQ_ for METHOD=WARD; regression test filed)."
+}

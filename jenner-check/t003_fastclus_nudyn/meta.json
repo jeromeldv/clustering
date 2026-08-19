@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_fastclus_nudyn",
+  "source_file": "cours-20241002T144907Z-001/cours/pgm_P3_profilweb.txt",
+  "source_blob_sha": "f5f671a107cd489fc68dbc6801d59077b392f384",
+  "source_commit": "cff7d0e48e9aadcfb4a721626099d7e807222994",
+  "notes": "Etape 5.2 (nuees dynamiques / k-means-style clustering): PROC FASTCLUS MAXCLUSTERS=6 on the same fabricated ACM-dimension sample as t002. The output cluster variable is named 'clust' rather than the author's 'cluster' (Jenner's parser currently rejects CLUSTER=cluster -- the identifier collides with the option's own keyword token, even though CLUSTER is also this option's documented default value; regression test filed)."
+}

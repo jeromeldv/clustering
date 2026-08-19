@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cm_profilweb_recupacm_ech
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cm_profilweb_recupacm_ech (20 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC CLUSTER data=cm_profilweb_recupacm_ech method=Ward
+
+NOTE: Using native Rust for hierarchical clustering
+NOTE: PROC CLUSTER: 20 observations, 6 variables clustered using Ward method
+NOTE: PROC SORT data=cm_tree
+
+NOTE: Read 39 rows from cm_tree.
+NOTE: Wrote cm_tree (39 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC PRINT data=cm_tree
+
+NOTE: PROC PRINT completed: 16 observations printed, 5 variables

@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T14:10:00Z",
+  "_captured_run_id": "r_e665472ea2d74a8c81254c898d83f67e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cm_profilweb_recupacm (20 rows, 7 columns).",
+    "NOTE: PROC FASTCLUS: 20 observations, 6 variables, 6 clusters using k-means",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

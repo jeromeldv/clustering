@@ -1,0 +1,18 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA cm_profilweb_comp_nudyn
+
+NOTE: Processing inline DATALINES (20 lines)
+
+NOTE: Read 20 rows from DATALINES.
+NOTE: Wrote cm_profilweb_comp_nudyn (20 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC LOGISTIC data=cm_profilweb_comp_nudyn
+
+NOTE: Using Python statsmodels.api.Logit version 0.14.6
+NOTE: Output dataset cm_pred written with 20 observations.
+NOTE: PROC LOGISTIC completed. Results written to: ./ods_output/logistic_results.spec.json
+NOTE: PROC PRINT data=cm_pred
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables

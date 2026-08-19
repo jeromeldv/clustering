@@ -1,0 +1,369 @@
+                The LOGISTIC Procedure                 
+                   Model Information                   
+
+Data Set                   WORK.CM_PROFILWEB_COMP_NUDYN
+Response Variable          cluster                     
+Number of Response Levels  3                           
+Model                      generalized logit           
+Optimization Technique     Newton-Raphson              
+
+Number of Observations Read        20
+Number of Observations Used        20
+
+          Model Convergence Status           
+
+Convergence criterion (GCONV=1E-8) satisfied.
+
+Model Fit Statistics
+
+Criterion     Value
+---------  --------
+AIC          68.000
+-2 Log L      0.000
+SC          101.855
+
+                                      Analysis of Maximum Likelihood Estimates                                      
+
+Parameter                                                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+--------------  -----------------------------------  --------  --------  --------------  ---------------  ----------
+Intercept                                                   1   -4.0568               .                .           .
+typ_client      Carte_partenaire 1.<=1000e 12-24m L         1    8.2990               .                .           .
+typ_client      Credit_voiture 3.                           1    4.3248               .                .           .
+typ_client      Credit_voiture 3.                           1    4.0722               .                .           .
+typ_client      Credit_voiture 4.                           1    7.3832               .                .           .
+typ_client      PasClient ? 6m-12m LogeParents Celi         1   -2.1735               .                .           .
+typ_client      PasClient ? ? Locataire Celibataire         1   -2.3464               .                .           .
+typ_client      PasClient ? ? LogeEmployeur NR Poit         1   -2.3464               .                .           .
+typ_client      PasClient ? ? proprietaire Marie Ce         1   -2.3464               .                .           .
+typ_client      Reserve_d_argent 2.                         1   -4.9427               .                .           .
+typ_client      Reserve_d_argent 2.                         1   -2.5166               .                .           .
+typ_client      Reserve_d_argent 4.                         1   -2.6307               .                .           .
+typ_client      Reserve_d_argent 5.                         1   -5.4965               .                .           .
+typ_client      Reserve_d_argent 6.                         1   -2.5166               .                .           .
+typ_client      Reserve_d_argent 7.>12000e 12-24m L         1   -2.5166               .                .           .
+typ_client      Reserve_d_argent 7.>12000e >24mois          1   -2.5166               .                .           .
+montant_credit  24mois proprietai                           1   -2.5166               .                .           .
+montant_credit  2m LogeParents Ma                           1    4.3248               .                .           .
+montant_credit  4mois Locataire C                           1   -2.5166               .                .           .
+montant_credit  4mois Locataire M                           1   -2.6176               .                .           .
+montant_credit  4mois proprietair                           1   -2.8790               .                .           .
+montant_credit  Lorraine ? nonass                           1   -2.3464               .                .           .
+montant_credit  bataire HorsFranc                           1   -2.1735               .                .           .
+montant_credit  e6m Locataire Cel                           1   -2.4243               .                .           .
+montant_credit  e6m Locataire Veu                           1   -2.5184               .                .           .
+montant_credit  geParents Celibat                           1    4.2131               .                .           .
+montant_credit  ntre 3000a3999 no                           1   -2.3464               .                .           .
+montant_credit  ocataire Celibata                           1    3.9593               .                .           .
+montant_credit  ogeEmployeur Divo                           1   -2.5166               .                .           .
+montant_credit  ogeEmployeur Veuf                           1    4.3398               .                .           .
+montant_credit  ois AccessionPro                            1    7.3832               .                .           .
+montant_credit  ois proprietaire                            1    4.0722               .                .           .
+montant_credit  ouCharentes ? non                           1   -2.3464               .                .           .
+montant_credit  proprietaire Divo                           1   -2.5166               .                .           .
+anciennete      Divorce                                     1    3.6494               .                .           .
+anciennete      Marie Ba                                    1    4.0722               .                .           .
+anciennete      Marie Lo                                    1    3.7338               .                .           .
+anciennete      aire Nor                                    1    4.2131               .                .           .
+anciennete      arie Lor                                    1   -2.6176               .                .           .
+anciennete      assure                                      1   -2.3464               .                .           .
+anciennete      e 1000a1                                    1   -2.1735               .                .           .
+anciennete      e Marie                                     1   -2.8790               .                .           .
+anciennete      elibatai                                    1   -2.5166               .                .           .
+anciennete      f DOMTOM                                    1   -2.5184               .                .           .
+anciennete      ibataire                                    1   -2.4243               .                .           .
+anciennete      ire Cent                                    1    3.9593               .                .           .
+anciennete      libatair                                    1   -2.6307               .                .           .
+anciennete      nassure                                     1   -2.3464               .                .           .
+anciennete      rce Hors                                    1   -2.5166               .                .           .
+anciennete      rce Poit                                    1   -2.5166               .                .           .
+anciennete      re Marie                                    1   -2.5166               .                .           .
+anciennete      rie DOMT                                    1    4.3248               .                .           .
+anciennete      ure                                         1   -2.3464               .                .           .
+logmt           1000 assure                                 1    4.3398               .                .           .
+logmt           499 assure                                  1   -2.1735               .                .           .
+logmt           <1000 assure                                1   -2.5184               .                .           .
+logmt           Aquitaine 2000a2999                         1    3.6494               .                .           .
+logmt           BasseNormandie 1000                         1   -2.4243               .                .           .
+logmt           France 5000etplus n                         1   -2.5166               .                .           .
+logmt           Lorraine 5000etplus                         1   -2.8790               .                .           .
+logmt           NordPasDeCalais 500                         1   -2.5166               .                .           .
+logmt           OM 1500a1999 assure                         1    4.3248               .                .           .
+logmt           dPasDeCalais <1000                          1    4.2131               .                .           .
+logmt           e Auvergne 1500a199                         1   -2.6307               .                .           .
+logmt           ouCharentes 5000etp                         1   -2.5166               .                .           .
+logmt           raine 2000a2999 ass                         1   -2.6176               .                .           .
+logmt           re 1500a1999 nonass                         1    3.9593               .                .           .
+logmt           re Aquitaine 1000a1                         1   -2.5166               .                .           .
+logmt           rraine 2000a2999 no                         1    3.7338               .                .           .
+logmt           sseNormandie 3000a3                         1    4.0722               .                .           .
+sitfam          0etplus assure                              1   -2.5166               .                .           .
+sitfam          499 assure                                  1   -2.5166               .                .           .
+sitfam          9 assure                                    1   -2.6307               .                .           .
+sitfam          999 assure                                  1    4.0722               .                .           .
+sitfam          a1499 assure                                1   -2.4243               .                .           .
+sitfam          assure                                      1    4.9836               .                .           .
+sitfam          lus nonassure                               1   -2.5166               .                .           .
+sitfam          nassure                                     1    3.7338               .                .           .
+sitfam          onassure                                    1   -2.5166               .                .           .
+sitfam          ure                                         1    1.3417               .                .           .
+Intercept                                                   1   -7.3563               .                .           .
+typ_client      Carte_partenaire 1.<=1000e 12-24m L         1   -3.3481               .                .           .
+typ_client      Credit_voiture 3.                           1   -1.7441               .                .           .
+typ_client      Credit_voiture 3.                           1   -1.6715               .                .           .
+typ_client      Credit_voiture 4.                           1   -3.0568               .                .           .
+typ_client      PasClient ? 6m-12m LogeParents Celi         1    5.0759               .                .           .
+typ_client      PasClient ? ? Locataire Celibataire         1    5.6808               .                .           .
+typ_client      PasClient ? ? LogeEmployeur NR Poit         1    5.6808               .                .           .
+typ_client      PasClient ? ? proprietaire Marie Ce         1    5.6808               .                .           .
+typ_client      Reserve_d_argent 2.                         1   -4.0206               .                .           .
+typ_client      Reserve_d_argent 2.                         1   -2.0326               .                .           .
+typ_client      Reserve_d_argent 4.                         1   -2.0845               .                .           .
+typ_client      Reserve_d_argent 5.                         1   -3.7510               .                .           .
+typ_client      Reserve_d_argent 6.                         1   -2.0326               .                .           .
+typ_client      Reserve_d_argent 7.>12000e 12-24m L         1   -2.0326               .                .           .
+typ_client      Reserve_d_argent 7.>12000e >24mois          1   -2.0326               .                .           .
+montant_credit  24mois proprietai                           1   -2.0326               .                .           .
+montant_credit  2m LogeParents Ma                           1   -1.7441               .                .           .
+montant_credit  4mois Locataire C                           1   -2.0326               .                .           .
+montant_credit  4mois Locataire M                           1   -1.9128               .                .           .
+montant_credit  4mois proprietair                           1   -1.8382               .                .           .
+montant_credit  Lorraine ? nonass                           1    5.6808               .                .           .
+montant_credit  bataire HorsFranc                           1    5.0759               .                .           .
+montant_credit  e6m Locataire Cel                           1   -1.9875               .                .           .
+montant_credit  e6m Locataire Veu                           1   -2.0331               .                .           .
+montant_credit  geParents Celibat                           1   -1.6675               .                .           .
+montant_credit  ntre 3000a3999 no                           1    5.6808               .                .           .
+montant_credit  ocataire Celibata                           1   -1.6013               .                .           .
+montant_credit  ogeEmployeur Divo                           1   -2.0326               .                .           .
+montant_credit  ogeEmployeur Veuf                           1   -1.7468               .                .           .
+montant_credit  ois AccessionPro                            1   -3.0568               .                .           .
+montant_credit  ois proprietaire                            1   -1.6715               .                .           .
+montant_credit  ouCharentes ? non                           1    5.6808               .                .           .
+montant_credit  proprietaire Divo                           1   -2.0326               .                .           .
+anciennete      Divorce                                     1   -1.5000               .                .           .
+anciennete      Marie Ba                                    1   -1.6715               .                .           .
+anciennete      Marie Lo                                    1   -1.5568               .                .           .
+anciennete      aire Nor                                    1   -1.6675               .                .           .
+anciennete      arie Lor                                    1   -1.9128               .                .           .
+anciennete      assure                                      1    5.6808               .                .           .
+anciennete      e 1000a1                                    1    5.0759               .                .           .
+anciennete      e Marie                                     1   -1.8382               .                .           .
+anciennete      elibatai                                    1   -2.0326               .                .           .
+anciennete      f DOMTOM                                    1   -2.0331               .                .           .
+anciennete      ibataire                                    1   -1.9875               .                .           .
+anciennete      ire Cent                                    1   -1.6013               .                .           .
+anciennete      libatair                                    1   -2.0845               .                .           .
+anciennete      nassure                                     1    5.6808               .                .           .
+anciennete      rce Hors                                    1   -2.0326               .                .           .
+anciennete      rce Poit                                    1   -2.0326               .                .           .
+anciennete      re Marie                                    1   -2.0326               .                .           .
+anciennete      rie DOMT                                    1   -1.7441               .                .           .
+anciennete      ure                                         1    5.6808               .                .           .
+logmt           1000 assure                                 1   -1.7468               .                .           .
+logmt           499 assure                                  1    5.0759               .                .           .
+logmt           <1000 assure                                1   -2.0331               .                .           .
+logmt           Aquitaine 2000a2999                         1   -1.5000               .                .           .
+logmt           BasseNormandie 1000                         1   -1.9875               .                .           .
+logmt           France 5000etplus n                         1   -2.0326               .                .           .
+logmt           Lorraine 5000etplus                         1   -1.8382               .                .           .
+logmt           NordPasDeCalais 500                         1   -2.0326               .                .           .
+logmt           OM 1500a1999 assure                         1   -1.7441               .                .           .
+logmt           dPasDeCalais <1000                          1   -1.6675               .                .           .
+logmt           e Auvergne 1500a199                         1   -2.0845               .                .           .
+logmt           ouCharentes 5000etp                         1   -2.0326               .                .           .
+logmt           raine 2000a2999 ass                         1   -1.9128               .                .           .
+logmt           re 1500a1999 nonass                         1   -1.6013               .                .           .
+logmt           re Aquitaine 1000a1                         1   -2.0326               .                .           .
+logmt           rraine 2000a2999 no                         1   -1.5568               .                .           .
+logmt           sseNormandie 3000a3                         1   -1.6715               .                .           .
+sitfam          0etplus assure                              1   -2.0326               .                .           .
+sitfam          499 assure                                  1   -2.0326               .                .           .
+sitfam          9 assure                                    1   -2.0845               .                .           .
+sitfam          999 assure                                  1   -1.6715               .                .           .
+sitfam          a1499 assure                                1   -1.9875               .                .           .
+sitfam          assure                                      1   -5.0057               .                .           .
+sitfam          lus nonassure                               1   -2.0326               .                .           .
+sitfam          nassure                                     1   -1.5568               .                .           .
+sitfam          onassure                                    1   -2.0326               .                .           .
+sitfam          ure                                         1   -3.5141               .                .           .
+
+                   Odds Ratio Estimates                   
+
+                                95% Wald Confidence Limits
+Effect          Point Estimate                            
+--------------  --------------  ------------  ------------
+typ_client            >999.999             .             .
+typ_client              75.549             .             .
+typ_client              58.686             .             .
+typ_client            >999.999             .             .
+typ_client               0.114             .             .
+typ_client               0.096             .             .
+typ_client               0.096             .             .
+typ_client               0.096             .             .
+typ_client               0.007             .             .
+typ_client               0.081             .             .
+typ_client               0.072             .             .
+typ_client               0.004             .             .
+typ_client               0.081             .             .
+typ_client               0.081             .             .
+typ_client               0.081             .             .
+montant_credit           0.081             .             .
+montant_credit          75.549             .             .
+montant_credit           0.081             .             .
+montant_credit           0.073             .             .
+montant_credit           0.056             .             .
+montant_credit           0.096             .             .
+montant_credit           0.114             .             .
+montant_credit           0.089             .             .
+montant_credit           0.081             .             .
+montant_credit          67.568             .             .
+montant_credit           0.096             .             .
+montant_credit          52.418             .             .
+montant_credit           0.081             .             .
+montant_credit          76.691             .             .
+montant_credit        >999.999             .             .
+montant_credit          58.686             .             .
+montant_credit           0.096             .             .
+montant_credit           0.081             .             .
+anciennete              38.453             .             .
+anciennete              58.686             .             .
+anciennete              41.836             .             .
+anciennete              67.568             .             .
+anciennete               0.073             .             .
+anciennete               0.096             .             .
+anciennete               0.114             .             .
+anciennete               0.056             .             .
+anciennete               0.081             .             .
+anciennete               0.081             .             .
+anciennete               0.089             .             .
+anciennete              52.418             .             .
+anciennete               0.072             .             .
+anciennete               0.096             .             .
+anciennete               0.081             .             .
+anciennete               0.081             .             .
+anciennete               0.081             .             .
+anciennete              75.549             .             .
+anciennete               0.096             .             .
+logmt                   76.691             .             .
+logmt                    0.114             .             .
+logmt                    0.081             .             .
+logmt                   38.453             .             .
+logmt                    0.089             .             .
+logmt                    0.081             .             .
+logmt                    0.056             .             .
+logmt                    0.081             .             .
+logmt                   75.549             .             .
+logmt                   67.568             .             .
+logmt                    0.072             .             .
+logmt                    0.081             .             .
+logmt                    0.073             .             .
+logmt                   52.418             .             .
+logmt                    0.081             .             .
+logmt                   41.836             .             .
+logmt                   58.686             .             .
+sitfam                   0.081             .             .
+sitfam                   0.081             .             .
+sitfam                   0.072             .             .
+sitfam                  58.686             .             .
+sitfam                   0.089             .             .
+sitfam                 145.999             .             .
+sitfam                   0.081             .             .
+sitfam                  41.836             .             .
+sitfam                   0.081             .             .
+sitfam                   3.826             .             .
+typ_client               0.035             .             .
+typ_client               0.175             .             .
+typ_client               0.188             .             .
+typ_client               0.047             .             .
+typ_client             160.118             .             .
+typ_client             293.178             .             .
+typ_client             293.178             .             .
+typ_client             293.178             .             .
+typ_client               0.018             .             .
+typ_client               0.131             .             .
+typ_client               0.124             .             .
+typ_client               0.023             .             .
+typ_client               0.131             .             .
+typ_client               0.131             .             .
+typ_client               0.131             .             .
+montant_credit           0.131             .             .
+montant_credit           0.175             .             .
+montant_credit           0.131             .             .
+montant_credit           0.148             .             .
+montant_credit           0.159             .             .
+montant_credit         293.178             .             .
+montant_credit         160.118             .             .
+montant_credit           0.137             .             .
+montant_credit           0.131             .             .
+montant_credit           0.189             .             .
+montant_credit         293.178             .             .
+montant_credit           0.202             .             .
+montant_credit           0.131             .             .
+montant_credit           0.174             .             .
+montant_credit           0.047             .             .
+montant_credit           0.188             .             .
+montant_credit         293.178             .             .
+montant_credit           0.131             .             .
+anciennete               0.223             .             .
+anciennete               0.188             .             .
+anciennete               0.211             .             .
+anciennete               0.189             .             .
+anciennete               0.148             .             .
+anciennete             293.178             .             .
+anciennete             160.118             .             .
+anciennete               0.159             .             .
+anciennete               0.131             .             .
+anciennete               0.131             .             .
+anciennete               0.137             .             .
+anciennete               0.202             .             .
+anciennete               0.124             .             .
+anciennete             293.178             .             .
+anciennete               0.131             .             .
+anciennete               0.131             .             .
+anciennete               0.131             .             .
+anciennete               0.175             .             .
+anciennete             293.178             .             .
+logmt                    0.174             .             .
+logmt                  160.118             .             .
+logmt                    0.131             .             .
+logmt                    0.223             .             .
+logmt                    0.137             .             .
+logmt                    0.131             .             .
+logmt                    0.159             .             .
+logmt                    0.131             .             .
+logmt                    0.175             .             .
+logmt                    0.189             .             .
+logmt                    0.124             .             .
+logmt                    0.131             .             .
+logmt                    0.148             .             .
+logmt                    0.202             .             .
+logmt                    0.131             .             .
+logmt                    0.211             .             .
+logmt                    0.188             .             .
+sitfam                   0.131             .             .
+sitfam                   0.131             .             .
+sitfam                   0.124             .             .
+sitfam                   0.188             .             .
+sitfam                   0.137             .             .
+sitfam                   0.007             .             .
+sitfam                   0.131             .             .
+sitfam                   0.211             .             .
+sitfam                   0.131             .             .
+sitfam                   0.030             .             .
+
+
+  Obs  cluster                           typ_client
+-----  -------  -----------------------------------
+    1        1  Reserve_d_argent 5.]6000e-8000e] >2
+    2        1  Reserve_d_argent 2.]1000e-3000e] >2
+    3        2  Credit_voiture 4.]3000e-6000e] >24m
+    4        1  Reserve_d_argent 4.]3000e-6000e] 6m
+    5        3  PasClient ? ? proprietaire Marie Ce
+    6        2  Carte_partenaire 1.<=1000e -de6m Lo
+    7        1  Reserve_d_argent 7.>12000e 12-24m L
+    8        2  Credit_voiture 3.]2000e-3000e] >24m
+    9        1  Reserve_d_argent 2.]1000e-3000e] -d
+   10        3  PasClient ? 6m-12m LogeParents Celi
+
+... 10 more observations (showing 10 of 20)
+
