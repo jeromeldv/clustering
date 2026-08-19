@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T14:05:00Z",
+  "_captured_run_id": "r_5fc82af6f8a4432eadbaef4531cc152e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote cm_profilweb_recupacm_ech (20 rows, 7 columns).",
+    "NOTE: PROC CLUSTER: 20 observations, 6 variables clustered using Ward method",
+    "NOTE: Wrote cm_tree (39 rows, 12 columns).",
+    "NOTE: PROC PRINT completed: 16 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

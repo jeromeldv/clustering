@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_projet1_acm",
+  "source_file": "projet1.sas",
+  "source_blob_sha": "44504c47398842dcfdb5ae2de70ddc5e20b2045a",
+  "source_commit": "cff7d0e48e9aadcfb4a721626099d7e807222994",
+  "notes": "Import + recode + two PROC FREQ tables + random sample + PROC CORRESP (ACM/multiple correspondence analysis) on a French bank customer web-profile dataset; the hardcoded UNC INFILE path was replaced with the same 14-column schema supplied inline via DATALINES, and the delimiter was inlined as a literal ';' (Jenner does not yet honor INFILE DLM=variable-name; regression test filed)."
+}

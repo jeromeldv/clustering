@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_logistic_glogit",
+  "source_file": "cours-20241002T144907Z-001/cours/pgm_P3_profilweb.txt",
+  "source_blob_sha": "f5f671a107cd489fc68dbc6801d59077b392f384",
+  "source_commit": "cff7d0e48e9aadcfb4a721626099d7e807222994",
+  "notes": "Etape 6 (generalized logistic regression modeling the chosen clustering): PROC LOGISTIC with CLASS/MODEL .../LINK=GLOGIT and an OUTPUT PREDPROBS= step, on a fabricated 20-row sample with a 3-level cluster outcome and the same categorical predictors as the original (typ_client, montant_credit, anciennete, logmt, sitfam, tr_age, revfyr, assurance); the utilisation_credit/activite predictors and the final SCORE step (which needs the full profil_web_export dataset) were dropped to keep the class-variable count sane relative to sample size."
+}
